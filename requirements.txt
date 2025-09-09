@@ -1,0 +1,11 @@
+transformers==4.51.3 
+accelerate
+qwen-vl-utils[decord]
+flash-attn --no-build-isolation
+decord
+pillow
+tokenizers==0.21.4
+torch==2.8.0
+torchvision==0.23.0
+Jinja2
+opencv-python

@@ -8,3 +8,10 @@ wheels/
 
 # venv
 .venv
+pedestrian_accident.mp4
+videos
+outputs
+models
+.cache
+
+flagged/log.csv
